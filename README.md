@@ -52,6 +52,7 @@ every byte before it writes anything.
 - **Timing:** they run at Vampire Savior's game speeds. At factory settings NORMAL is the same speed as
   in Vampire Savior 2 and TURBO is one step slower. Compared at the same speed and with the same random
   draws, moves from Phobos, Donovan and Pyron match Vampire Savior 2 hit for hit and frame for frame. 
+  The [proof sheets](https://alexrichard.org/vs-proof-sheets/) show most of the matching in visual and audio form (for human checks)
 - **Potential gaps:** While the VS2 characters' movelists have been thoroughly tested, as well as most moves known to alter their sprites (throws, midnight bliss...),
   there still is the possibility of gaps in reactions or interactions (e.g. some DF interactions, some reactions to moves). Please open an issue if you find something I missed.
   
@@ -68,8 +69,7 @@ every byte before it writes anything.
 
 In versus:
 
-- Donovan's **Press of Death** sometimes shows the wrong colours.
-- Killshread's electrocuted state has a wrong palette.
+- Phobos, Donovan and Pyron have their regulare palette during Dark Force (unlike in VS2)
 - On the select screen, **player 2's Donovan has an orange sword** — an accepted trade-off (palette limitations).
 - The three new characters **use their shell's win quotes**.
 
